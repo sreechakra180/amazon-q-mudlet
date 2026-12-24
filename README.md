@@ -5,7 +5,7 @@ Connects coding tasks with an AI agent, written in Lua.
 <!-- demo:start -->
 [![Watch the demo of Coder Tasks Module](https://sreechakra180.github.io/project-videos/amazon-q-mudlet/thumb.jpg)](https://sreechakra180.github.io/project-videos/amazon-q-mudlet/)
 
-**[Watch the video](https://sreechakra180.github.io/project-videos/amazon-q-mudlet/)** (2:47, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/amazon-q-mudlet/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+**[Watch the video](https://sreechakra180.github.io/project-videos/amazon-q-mudlet/)** (2:59, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/amazon-q-mudlet/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
 **Status:** Completed - tests pass with sample answers
 <!-- demo:end -->
